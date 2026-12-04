@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" fill="none">
+  <rect width="1120" height="340" rx="20" fill="#060913"/>
+  <rect x="16" y="16" width="1088" height="308" rx="16" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="48" y="60" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700">AutoShip Multi-Stage Docker Architecture</text>
+  <text x="48" y="84" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="13">Lean Node 22 Alpine container build isolating dev dependencies from the non-root production runtime</text>
+
+  <!-- Stage 1: deps -->
+  <rect x="48" y="118" width="310" height="170" rx="14" fill="#0f172a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="72" y="148" fill="#60a5fa" font-family="monospace" font-size="12" font-weight="700">STAGE 1: AS deps</text>
+  <text x="72" y="176" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700">node:22-alpine</text>
+  <text x="72" y="204" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; apk add libc6-compat</text>
+  <text x="72" y="226" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; COPY package*.json</text>
+  <text x="72" y="248" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; npm ci deterministic install</text>
+
+  <path d="M358 203 H398" stroke="#60a5fa" stroke-width="2.5"/>
+  <polygon points="398,197 410,203 398,209" fill="#60a5fa"/>
+
+  <!-- Stage 2: builder -->
+  <rect x="412" y="118" width="310" height="170" rx="14" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="436" y="148" fill="#a78bfa" font-family="monospace" font-size="12" font-weight="700">STAGE 2: AS builder</text>
+  <text x="436" y="176" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700">Standalone Compiler</text>
+  <text x="436" y="204" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; COPY node_modules from deps</text>
+  <text x="436" y="226" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; ENV DOCKER_BUILD=true</text>
+  <text x="436" y="248" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; npm run build (.next/standalone)</text>
+
+  <path d="M722 203 H762" stroke="#a78bfa" stroke-width="2.5"/>
+  <polygon points="762,197 774,203 762,209" fill="#a78bfa"/>
+
+  <!-- Stage 3: runner -->
+  <rect x="776" y="118" width="296" height="170" rx="14" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="800" y="148" fill="#34d399" font-family="monospace" font-size="12" font-weight="700">STAGE 3: AS runner</text>
+  <text x="800" y="176" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="17" font-weight="700">Hardened Runtime</text>
+  <text x="800" y="204" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; USER nextjs (UID 1001)</text>
+  <text x="800" y="226" fill="#cbd5e1" font-family="monospace" font-size="12">&#8226; HEALTHCHECK /api/health</text>
+  <text x="800" y="248" fill="#34d399" font-family="monospace" font-size="12">&#8226; CMD ["node", "server.js"]</text>
+</svg>

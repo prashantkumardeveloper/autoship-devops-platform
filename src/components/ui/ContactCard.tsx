@@ -33,15 +33,15 @@ export function ContactCard({ compact = false }: ContactCardProps) {
       </div>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
-        <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-800 bg-slate-900/70 p-3.5">
+        <div className="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-800 bg-slate-900/70 p-3.5">
           <a
             href={DEVELOPER_CONFIG.mailtoHref}
-            className="flex min-w-0 items-center gap-3 text-left transition hover:text-blue-300"
+            className="flex min-w-0 flex-1 items-center gap-3 text-left transition hover:text-blue-300"
           >
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400">
               <Mail className="h-4 w-4" />
             </div>
-            <div className="min-w-0">
+            <div className="min-w-0 flex-1">
               <div className="text-[11px] uppercase tracking-wider text-slate-400">
                 Email
               </div>
@@ -50,18 +50,18 @@ export function ContactCard({ compact = false }: ContactCardProps) {
               </div>
             </div>
           </a>
-          <CopyButton text={DEVELOPER_CONFIG.email} label="Copy" />
+          <CopyButton text={DEVELOPER_CONFIG.email} label="Copy" className="shrink-0" />
         </div>
 
-        <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-800 bg-slate-900/70 p-3.5">
+        <div className="flex min-w-0 items-center justify-between gap-2 rounded-xl border border-slate-800 bg-slate-900/70 p-3.5">
           <a
             href={DEVELOPER_CONFIG.telHref}
-            className="flex min-w-0 items-center gap-3 text-left transition hover:text-violet-300"
+            className="flex min-w-0 flex-1 items-center gap-3 text-left transition hover:text-violet-300"
           >
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-violet-500/15 text-violet-400">
               <Phone className="h-4 w-4" />
             </div>
-            <div className="min-w-0">
+            <div className="min-w-0 flex-1">
               <div className="text-[11px] uppercase tracking-wider text-slate-400">
                 Mobile
               </div>
@@ -70,7 +70,7 @@ export function ContactCard({ compact = false }: ContactCardProps) {
               </div>
             </div>
           </a>
-          <CopyButton text={DEVELOPER_CONFIG.phoneDisplay} label="Copy" />
+          <CopyButton text={DEVELOPER_CONFIG.phoneDisplay} label="Copy" className="shrink-0" />
         </div>
       </div>
 

@@ -165,7 +165,7 @@ export function AwsDeploymentClient({
 
       {/* Required Secrets & IAM Policy */}
       <div className="grid gap-6 lg:grid-cols-12">
-        <div className="glass-card rounded-2xl p-6 lg:col-span-6">
+        <div className="glass-card min-w-0 rounded-2xl p-6 lg:col-span-6">
           <div className="mb-4 flex items-center gap-2">
             <ShieldCheck className="h-4 w-4 text-violet-400" />
             <h3 className="text-base font-semibold text-white">
@@ -194,7 +194,7 @@ export function AwsDeploymentClient({
           </div>
         </div>
 
-        <div className="space-y-4 lg:col-span-6">
+        <div className="min-w-0 space-y-4 lg:col-span-6">
           <CodeBlock
             filename="iam-ecr-push-policy.json"
             language="json"

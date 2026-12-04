@@ -106,10 +106,10 @@ export function SupportFormClient() {
         <div className="flex flex-wrap items-center gap-3">
           <button
             type="submit"
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2.5 text-xs font-semibold text-white transition hover:from-blue-500 hover:to-violet-500"
+            className="inline-flex max-w-full items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2.5 text-left text-xs font-semibold text-white transition hover:from-blue-500 hover:to-violet-500"
           >
-            <Send className="h-3.5 w-3.5" />
-            <span>Open Email Client ({DEVELOPER_CONFIG.email})</span>
+            <Send className="h-3.5 w-3.5 shrink-0" />
+            <span className="break-all">Open Email Client ({DEVELOPER_CONFIG.email})</span>
           </button>
 
           <button

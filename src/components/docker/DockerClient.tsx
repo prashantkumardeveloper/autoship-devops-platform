@@ -103,7 +103,7 @@ export function DockerClient({
 
       {/* Containers & Images */}
       <div className="grid gap-6 lg:grid-cols-12">
-        <div className="glass-card rounded-2xl p-5 lg:col-span-6">
+        <div className="glass-card min-w-0 rounded-2xl p-5 lg:col-span-6">
           <div className="mb-4 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Container className="h-4 w-4 text-blue-400" />
@@ -145,7 +145,7 @@ export function DockerClient({
           </div>
         </div>
 
-        <div className="glass-card rounded-2xl p-5 lg:col-span-6">
+        <div className="glass-card min-w-0 rounded-2xl p-5 lg:col-span-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-base font-semibold text-white">
               Image Registry Artifacts

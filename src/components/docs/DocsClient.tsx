@@ -72,7 +72,7 @@ export function DocsClient({ envExample }: { envExample: string }) {
       </aside>
 
       {/* Docs Content */}
-      <div className="space-y-6 lg:col-span-8 xl:col-span-9">
+      <div className="min-w-0 space-y-6 lg:col-span-8 xl:col-span-9">
         {active === "installation" && (
           <section className="glass-card space-y-4 rounded-2xl p-6">
             <h3 className="text-xl font-bold text-white">
@@ -203,7 +203,7 @@ docker compose down`}
               <li>
                 Provision an EC2 Linux host with Docker installed and attach an
                 IAM Instance Profile granting{" "}
-                <code className="font-mono">
+                <code className="break-all font-mono">
                   AmazonEC2ContainerRegistryReadOnly
                 </code>
                 .

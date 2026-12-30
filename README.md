@@ -1,5 +1,6 @@
 # AutoShip — Automate. Test. Build. Ship.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel%20Production-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://autoship-devops-platform.vercel.app)
 ![Next.js](https://img.shields.io/badge/Next.js-App%20Router-000000?style=for-the-badge&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -9,6 +10,38 @@
 ![Vercel](https://img.shields.io/badge/Vercel-Compatible-000000?style=for-the-badge&logo=vercel)
 
 **AutoShip** is a production-quality DevOps automation portfolio platform demonstrating an end-to-end CI/CD engineering workflow across **GitHub Actions**, **Docker**, **GitHub Container Registry (GHCR)**, **AWS ECR / EC2**, and **Vercel-compatible Next.js** delivery.
+
+---
+
+## Live Demo
+
+- **Production Website:** [https://autoship-devops-platform.vercel.app](https://autoship-devops-platform.vercel.app)
+- **Deployment Platform:** [Vercel](https://vercel.com) (Next.js App Router, automatic Git integration on `main`, zero AWS runtime dependencies)
+- **Live Health Endpoint:** [`/api/health`](https://autoship-devops-platform.vercel.app/api/health)
+
+---
+
+## Table of Contents
+
+- [Live Demo](#live-demo)
+- [Project Overview](#project-overview)
+- [Dashboard Screenshot](#dashboard-screenshot)
+- [Architecture Diagram](#architecture-diagram)
+- [CI/CD Pipeline Diagram](#cicd-pipeline-diagram)
+- [Docker Multi-Stage Architecture](#docker-multi-stage-architecture)
+- [Key Features](#key-features)
+- [Project Folder Structure](#project-folder-structure)
+- [Local Installation & Development](#local-installation--development)
+- [Testing & Quality Verification](#testing--quality-verification)
+- [Docker Setup](#docker-setup)
+- [GitHub Actions Configuration](#github-actions-configuration)
+- [AWS Deployment Setup Guide](#aws-deployment-setup-guide)
+- [Environment Variables](#environment-variables)
+- [Vercel Deployment Instructions (Future Use)](#vercel-deployment-instructions-future-use)
+- [Troubleshooting](#troubleshooting)
+- [Future Improvements](#future-improvements)
+- [Developer Contact](#developer-contact)
+- [License](#license)
 
 ---
 
